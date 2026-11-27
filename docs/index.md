@@ -10,6 +10,11 @@
 
 
 ---
+### ლექცია 23/24 — კონვოლუცია და დელტა ფუნქცია
+
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1tdFNT7ivfyT4XKUDMtA6znMAZO7xhmc9/view?usp=drive_link)
+- 📚 მეორე შუალედური გამოცდის ნიმუშები: [1](https://docs.google.com/document/d/1EFsMLUyz2hsjm235_l7dpXDE2E1nSkTG/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link); [2](https://docs.google.com/document/d/1vowqI7FAbyo3a6Ltom1Rijz6jKnd8ETV/edit?ouid=110148669605332798451&rtpof=true&sd=true&usp=drive_link);
+
 
 ### ლექცია 21/22 — იმპულსური მახასიათებელი, ტრანსფერ ფუნქცია
 
