@@ -12,7 +12,7 @@
 ---
 ### ლექცია 27/28 — არა-ერთგვაროვანი წრფივი სისტემები
 
-- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1ga4onDbS693V4EBIAfT8GO2fVL1urMfY/view?usp=drive_link)
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1fMYR59Qpq-HrFAC0iJkd0RGHIeTYz84i/view?usp=drive_link)
 - 📝 დავალება: წიგნიდან [1] — Fundamentals of Differential Equations:
   - არა-ერთგვაროვანი წრფივი სისტემები: თავი 9.7, ნომრები: 7, 8, 9, 11, 13, 15, 17, 18, 20, 21, 22, 27, 32, 33, 34.
 
