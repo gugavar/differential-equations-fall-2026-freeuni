@@ -10,6 +10,14 @@
 
 
 ---
+### ლექცია 27/28 — არა-ერთგვაროვანი წრფივი სისტემები
+
+- 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/1ga4onDbS693V4EBIAfT8GO2fVL1urMfY/view?usp=drive_link)
+- 📝 დავალება: წიგნიდან [1] — Fundamentals of Differential Equations:
+  - არა-ერთგვაროვანი წრფივი სისტემები: თავი 9.7, ნომრები: 7, 8, 9, 11, 13, 15, 17, 18, 20, 21, 22, 27, 32, 33, 34.
+
+- 📚 [2026 წლის მეორე შუალედური (freeuni)](https://docs.google.com/document/d/1WbJo0biqPG7rZJfd_2mS7nZI3aEbb8cn/edit?usp=drive_link&ouid=110148669605332798451&rtpof=true&sd=true)
+
 ### ლექცია 25/26 — ერთგვაროვანი წრფივი სისტემები: რეალური და კომპლექსური ფესვების შემთხვევა
 
 - 🖥️ [ლექციის სქრინი](https://drive.google.com/file/d/18XL8KpWWEtZrY6n6tEQtsYWvI9DQFrBL/view?usp=drive_link)
